@@ -11,8 +11,8 @@ import io.cucumber.junit.platform.engine.Constants;
 @IncludeEngines("cucumber")
 @SelectClasspathResource("cucumber")
 @ConfigurationParameter(key = Constants.GLUE_PROPERTY_NAME, value = "steps")
-@ConfigurationParameter(key = Constants.PLUGIN_PROPERTY_NAME, value = "pretty, io.qameta.allure.cucumber7jvm.AllureCucumber7Jvm")
-     // value = "pretty, io.qameta.allure.cucumber7jvm.AllureCucumber7Jvm")
+@ConfigurationParameter(key = Constants.PLUGIN_PROPERTY_NAME,
+        value = "pretty, io.qameta.allure.cucumber7jvm.AllureCucumber7Jvm")
 @Tag("cucumber")
 public class CucumberRunner {
 }
